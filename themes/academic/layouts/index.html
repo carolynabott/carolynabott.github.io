@@ -35,7 +35,6 @@
   <ul class="pub-list-home">
     {{ $published := where .Site.RegularPages "Section" "research" }}
     {{ $published = where $published ".Params.pub_tab" "in" (slice "article" "book") }}
-    {{ $published = where $published ".Params.year" "ne" nil }}
     {{ $published = sort $published ".Params.year" "desc" }}
     {{ range first 5 $published }}
     {{ $pub := . }}

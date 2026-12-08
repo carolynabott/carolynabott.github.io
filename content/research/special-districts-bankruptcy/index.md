@@ -1,7 +1,6 @@
 ---
 title: "Why Do Special Districts File for Bankruptcy in the United States?"
 authors: ["Pengju Zhang", "Jinah Yoo", "Carolyn Abott"]
-year: 2025
 venue: "Public Budgeting & Finance (Forthcoming)"
 links:
   - name: "Publisher"

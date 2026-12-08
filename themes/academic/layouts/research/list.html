@@ -74,6 +74,9 @@
           </div>
           <div class="pub-meta">
             {{ with .Params.venue }}{{ . }}{{ end }}
+            {{ with .Params.awards }}
+            <ul class="pub-awards">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+            {{ end }}
           </div>
         </li>
         {{ end }}
